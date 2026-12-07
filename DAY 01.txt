@@ -1,0 +1,89 @@
+		                                                    01 
+
+
+
+1.  List three real-life scenarios where a multimeter would be used to troubleshoot a computer or smartphone issue, and explain in one line how the multimeter helps in each case.
+
+1. Computer won’t turn on :
+ Checks the power supply voltage to confirm whether the PSU is providing the correct power.
+
+2. Smartphone battery not charging :
+Measures the battery voltage and charging circuit to identify power or battery problems.
+
+3. Computer motherboard has a short circuit :
+Uses the continuity/resistance mode to find unwanted electrical connections or shorted components.
+
+2.Watch a short YouTube video demo of a POST card in action (search for 'POST card motherboard test'), then write a brief summary (3-4 lines) describing what the POST card displays and what problem it helped identify in the video.<br><br><em><strong>Hint:</strong> Focus on the codes shown and how they relate to hardware issues.</em>.
+
+LINK : https://www.youtube.com/watch?v=VIp9KAQw2FQ
+
+Summary :
+
+The POST card displayed hexadecimal POST codes while the motherboard was starting up.
+In the video, the motherboard stopped at POST code 38, showing where the startup process was getting stuck.
+The code helped the technician identify a hardware/POST initialization problem and continue diagnosing the motherboard.
+POST codes are BIOS-specific, so the code must be checked against the appropriate BIOS documentation.
+
+
+3. Download and install any free software diagnostic tool (such as HWMonitor, Speccy, or CrystalDiskInfo), run it on your laptop or desktop, and take a screenshot of the main dashboard showing system health details.<br><br><em><strong>Constraint:</strong> Blur or crop out any personal information before submitting.</em>.
+
+ 
+
+4.  Compare the use of a multimeter, POST card, and software diagnostics by creating a table with three columns (Tool, What it checks, Example Problem Detected) and fill in at least one example for each tool.
+
+Tool	
+What it checks	Example 
+Problem Detected
+Multimeter	
+Measures voltage, resistance, and continuity in electrical circuits.	
+Faulty power supply or a short circuit on the motherboard.
+POST Card	
+Displays POST/BIOS codes during computer startup.	
+RAM, CPU, or motherboard initialization failure.
+Software Diagnostics	
+Monitors hardware health, temperatures, storage, and system performance.	
+CPU overheating or a failing hard drive/SSD.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
