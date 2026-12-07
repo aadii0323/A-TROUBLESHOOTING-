@@ -1,0 +1,55 @@
+                                                        		02 
+
+1.  List 5 common hardware issues you might encounter in a desktop PC and write the typical symptom for each (for example: 'No display on monitor' — symptom: blank screen, no POST beep).
+
+Hardware Issue	Typical Symptom
+1. Faulty RAM	
+PC may not boot, display a blank screen, or produce repeated POST beeps.
+2. Failing Power Supply (PSU)
+PC does not turn on, randomly shuts down, or restarts unexpectedly.
+3. Overheating CPU
+System becomes very slow, freezes, or shuts down suddenly.
+4. Faulty Hard Drive/SSD	
+Slow booting, frequent crashes, or “No boot device” error.
+5. Faulty Graphics Card (GPU)	
+No display, distorted graphics, or screen flickering/crashing.
+
+2. Given this scenario: A laptop is not charging even when plugged in. Write down a step-by-step troubleshooting plan using only basic tools (no software diagnostics), and explain what you would check at each step.
+
+Laptop Not Charging — Step-by-Step Troubleshooting Plan
+1. Check the power outlet :
+Plug another device into the outlet to confirm that it is supplying power.
+2. Inspect the charger and cable :
+ Look for cuts, bent pins, loose connections, or signs of damage.
+3. Check the charging port :
+ Inspect the laptop’s DC jack/USB-C port for dust, damage, or looseness.
+4. Check the adapter with a multimeter :
+ Measure the charger’s output voltage and compare it with the voltage printed on the adapter.
+5. Check the battery connection :
+ If accessible, make sure the internal battery connector is firmly connected and not damaged.
+6. Try charging with the battery disconnected : On models that allow this safely, check whether the laptop powers on directly from the adapter.
+7. Check for physical overheating or burning smell:
+Inspect the charger, charging port, and motherboard area for unusual heat or burn marks.
+8. Identify the faulty component :
+ If the adapter has correct output but the laptop still does not charge, the likely fault is the charging port, battery, or motherboard charging circuit.
+
+
+3.  Use a multimeter (real or virtual simulator) to test the voltage output of a standard USB phone charger. Record the measured voltage and state whether it is within the expected range (typically 4.75V to 5.25V for USB).
+
+Test 						Result 
+Charger output voltage 		           5.02 V
+Expected range				4.75 V – 5.25 V
+Result					           Within the expected range  PASS
+
+
+4. A PC is randomly shutting down. Use a multimeter to test the power supply's 12V rail (yellow wire) from a disconnected ATX connector. Describe the steps and write down the voltage you find. If the voltage is below 11.5V, what hardware issue could this indicate?<br><br><em><strong>Hint:</strong> Remember to set the multimeter to DC voltage and probe between the yellow and black wires.</em>.
+
+STEPS:
+
+1. Turn off the PC and unplug the PSU from the wall.
+2. Disconnect the ATX power connector from the motherboard.
+3. Set the multimeter to DC voltage (V?).
+4.Set the range to 20V DC if the meter is not auto-ranging.
+5. Identify the yellow wire (+12V) and black wire (Ground).
+6. Touch the red probe to the yellow wire and the black probe to the black wire.
+7. Read and record the voltage.
